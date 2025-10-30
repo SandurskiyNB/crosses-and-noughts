@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_main">#E05810</color>
+    <color name="color_ripple">#3E13A6</color>
+    <color name="color_secondmain">#240E54</color>
+    <color name="color_field">#0D0C0C</color>
+    <color name="color_crosses">#560B27</color>
+    <color name="color_dead_crosses">#65560B27</color>
+    <color name="color_noughts">#1D2E94</color>
+    <color name="color_dead_noughts">#651D2E94</color>
+    <color name="color_win">#155609</color>
+    <color name="color_selected_cell_valid">#206D12</color>
+    <color name="color_selected_cell_invalid">#BA0000</color>
+
+    <color name="color_crosses_old">#7B1113</color>
+</resources>
